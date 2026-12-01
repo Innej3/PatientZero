@@ -2,8 +2,6 @@
 
 An outbreak spreads through a contact network. Later we can see who is infected, but not who started it. Can we work backwards to the source?
 
-**Short answer.** Replaying the outbreak by simulation (approximate Bayesian computation, ABC) finds the source better than "find the middle" shortcuts, and is not fooled by hubs. Its advantage is largest on scale-free networks; on small-world networks the simple Jordan centre is nearly as good. Once people recover, knowing *who has recovered* matters more than knowing who is sick now: it keeps ABC near rank 3–5 across every recovery rate and latent period tested, while current-case data alone drifts towards random guessing.
-
 ## Setup
 
 - **Networks** of about 85 nodes: random (Erdős–Rényi, ER), scale-free with hubs (Barabási–Albert, BA) and small-world (Watts–Strogatz, WS).
